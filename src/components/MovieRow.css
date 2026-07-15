@@ -1,0 +1,33 @@
+.movie-row{
+    padding:25px 60px;
+}
+
+.row-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:18px;
+}
+
+.row-header h2{
+    color:white;
+    font-size:28px;
+}
+
+.see-more{
+    color:#3ea6ff;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.movie-list{
+    display:flex;
+    gap:18px;
+    overflow-x:auto;
+    scrollbar-width:none;
+    scroll-behavior:smooth;
+}
+
+.movie-list::-webkit-scrollbar{
+    display:none;
+}

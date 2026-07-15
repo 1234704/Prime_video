@@ -1,0 +1,25 @@
+.movie-card{
+    min-width:260px;
+    height:145px;
+    border-radius:12px;
+    overflow:hidden;
+    cursor:pointer;
+    position:relative;
+    transition:.35s;
+}
+
+.movie-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.35s;
+}
+
+.movie-card:hover{
+    transform:scale(1.12);
+    z-index:50;
+}
+
+.movie-card:hover img{
+    transform:scale(1.05);
+}
