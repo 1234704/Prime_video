@@ -1,5 +1,6 @@
 import Navbar from "../components/Navbar";
 import MovieRow from "../components/MovieRow";
+import Footer from "../components/Footer";
 import movieData from "../data/movies";
 import "../App.css";
 
@@ -17,6 +18,7 @@ function Home() {
           />
         ))}
       </div>
+      <Footer />
     </>
   );
 }

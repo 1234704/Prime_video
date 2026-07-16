@@ -23,10 +23,10 @@ function Navbar() {
 
         {/* Prime Video Home */}
         <Link to="/home">Home</Link>
+       <Link to="/movies">Movies</Link>
 
-        <a href="#">Movies</a>
-
-        <a href="#">TV Shows</a>
+<Link to="/tvshows">TV Shows</Link> 
+       
       </div>
 
       {/* RIGHT */}

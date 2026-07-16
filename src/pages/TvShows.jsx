@@ -1,9 +1,25 @@
-function TVShows() {
+import Navbar from "../components/Navbar";
+import MovieRow from "../components/MovieRow";
+import Footer from "../components/Footer";
+import tvshows from "../data/tvshows";
+
+function TvShows() {
   return (
-    <div style={{ marginTop: "100px", color: "white", padding: "40px" }}>
-      <h1>TV Shows Page</h1>
-    </div>
+    <>
+      <Navbar />
+
+      <div style={{ paddingTop: "90px" }}>
+        {tvshows.map((section, index) => (
+          <MovieRow
+            key={index}
+            title={section.category}
+            movies={section.movies}
+          />
+        ))}
+      </div>
+      <Footer />
+    </>
   );
 }
 
-export default TVShows;
+export default TvShows;

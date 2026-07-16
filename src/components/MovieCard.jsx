@@ -1,20 +1,21 @@
-import { useState } from "react";
-import PreviewModal from "./PreviewModal";
 import "./MovieCard.css";
 
 function MovieCard({ movie }) {
-
-  const [showPreview, setShowPreview] = useState(false);
-
   return (
-    <div
-      className="movie-card"
-      onMouseEnter={() => setShowPreview(true)}
-      onMouseLeave={() => setShowPreview(false)}
-    >
+    <div className="movie-card">
       <img src={movie.image} alt={movie.title} />
 
-      {showPreview && <PreviewModal movie={movie} />}
+      <div className="movie-info">
+        <h3>{movie.title}</h3>
+
+        <p>
+          {movie.year} • {movie.duration}
+        </p>
+
+        <span className="rating">{movie.rating}</span>
+
+        <p className="description">{movie.description}</p>
+      </div>
     </div>
   );
 }

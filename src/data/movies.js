@@ -27,7 +27,7 @@ import poster25 from "../assets/posters/poster25.jpg";
 
 const movieData = [
   {
-    category: "Recently Added",
+    category: "Newly Added",
     movies: [
       { title: "Reacher", image: poster1, year: "2025", duration: "50m", rating: "16+", description: "Prime Original action series." },
       { title: "The Boys", image: poster2, year: "2025", duration: "58m", rating: "18+", description: "Superhero action drama." },

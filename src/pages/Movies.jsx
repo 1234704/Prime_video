@@ -1,8 +1,25 @@
+import Navbar from "../components/Navbar";
+import MovieRow from "../components/MovieRow";
+import Footer from "../components/Footer";
+import moviesPage from "../data/moviesPage";
+
 function Movies() {
   return (
-    <div style={{ marginTop: "100px", color: "white", padding: "40px" }}>
-      <h1>Movies Page</h1>
-    </div>
+    <>
+      <Navbar />
+
+      <div style={{ paddingTop: "90px" }}>
+        {moviesPage.map((section, index) => (
+          <MovieRow
+            key={index}
+            title={section.category}
+            movies={section.movies}
+          />
+        ))}
+      </div>
+
+      <Footer />
+    </>
   );
 }
 
